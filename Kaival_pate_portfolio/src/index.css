@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Cyberpunk Dark Theme */
+    --background: 220 30% 5%;
+    --foreground: 0 0% 95%;
+
+    --card: 220 25% 8%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 220 25% 8%;
+    --popover-foreground: 0 0% 95%;
+
+    /* Purple-blue primary */
+    --primary: 260 70% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Darker purple for secondary */
+    --secondary: 260 50% 25%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 220 20% 15%;
+    --muted-foreground: 0 0% 60%;
+
+    /* Cyan accent */
+    --accent: 190 80% 55%;
+    --accent-foreground: 220 30% 5%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 260 70% 60%;
+
+    --radius: 0.75rem;
+
+    /* Neon glow colors - Enhanced */
+    --neon-purple: 280 100% 75%;
+    --neon-cyan: 180 100% 65%;
+    --neon-pink: 320 100% 70%;
+    --neon-green: 150 100% 60%;
+    --neon-blue: 220 100% 70%;
+
+    /* Gradients - More vibrant */
+    --gradient-primary: linear-gradient(135deg, hsl(280 100% 65%), hsl(320 100% 70%));
+    --gradient-cyber: linear-gradient(135deg, hsl(280 100% 65%), hsl(180 100% 65%));
+    --gradient-glow: linear-gradient(90deg, hsl(280 100% 75%), hsl(180 100% 65%), hsl(320 100% 70%));
+    --gradient-text: linear-gradient(135deg, hsl(280 100% 75%), hsl(180 100% 65%), hsl(320 100% 70%));
+
+    /* Shadows and glows - More intense */
+    --glow-primary: 0 0 30px hsl(280 100% 65% / 0.6), 0 0 60px hsl(280 100% 65% / 0.4), 0 0 90px hsl(280 100% 65% / 0.2);
+    --glow-cyan: 0 0 30px hsl(180 100% 65% / 0.6), 0 0 60px hsl(180 100% 65% / 0.4), 0 0 90px hsl(180 100% 65% / 0.2);
+    --glow-pink: 0 0 30px hsl(320 100% 70% / 0.6), 0 0 60px hsl(320 100% 70% / 0.4);
+    --glow-strong: 0 0 40px hsl(280 100% 75% / 0.8), 0 0 80px hsl(280 100% 75% / 0.5), 0 0 120px hsl(280 100% 75% / 0.3);
+    --shadow-card: 0 10px 50px hsl(220 30% 5% / 0.7);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-grotesk;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-orbitron;
+  }
+}
